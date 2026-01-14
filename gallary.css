@@ -3,6 +3,12 @@
 .gallery {
     padding: 60px 20px;
     background: #f9f9f9;
+    min-height: 60vh;
+}
+
+.gallary-item {
+    position: relative;
+    overflow: hidden;
 }
 
 .gallery-grid {
