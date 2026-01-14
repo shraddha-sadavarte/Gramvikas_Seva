@@ -3,134 +3,143 @@
 <head>
     <meta charset="UTF-8">
     <title>Our Programs | Gramvikas Seva</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="programmes.css">
 </head>
 <body>
 
-    <!-- HEADER (same for all pages) -->
-    <header>
-        <div class="logo">
-            <img src="images/logo.jfif" alt="Gramvikas Seva">
+<!-- HEADER -->
+<header class="main-header">
+    <div class="logo">
+        <img src="images/logo.jfif" alt="Gramvikas Seva">
+        <h1>Gramvikas Seva</h1>
+    </div>
+
+    <nav>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="programmes.html" class="active">Programme</a></li>
+            <li><a href="gallary.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="donate.html" class="donate-btn">Donate </a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- PAGE BANNER -->
+<section class="page-banner">
+    <h1>Our Programs</h1>
+    <p>Creating sustainable impact in rural communities</p>
+</section>
+
+<!-- PROGRAMS -->
+<section class="programs">
+    <div class="program-card">
+        <div class="img-text">
+            <img src="images/education.webp" alt="Education">
+            <h3>Education</h3>
         </div>
-        <nav>
-            <ul class="nav-links">
+        <p>
+            Providing quality education, digital learning,
+            scholarships, and school infrastructure.
+        </p>
+    </div>
+
+    <div class="program-card">
+        <div class="img-text">
+            <img src="images/healthcare.webp" alt="Healthcare">
+            <h3>Healthcare</h3>
+        </div>
+        <p>
+            Health camps, maternal care, nutrition awareness,
+            and medical support in villages.
+        </p>
+    </div>
+
+    <div class="program-card">
+        <div class="img-text">
+            <img src="images/women.jfif" alt="Women Empowerment">
+            <h3>Women Empowerment</h3>
+        </div>
+        <p>
+            Skill development, self-help groups,
+            and financial literacy for women.
+        </p>
+    </div>
+
+    <div class="program-card">
+        <div class="img-text">
+            <img src="images/rural.jfif" alt="Rural Development">
+            <h3>Rural Development</h3>
+        </div>
+        <p>
+            Clean water, sanitation, housing
+            and livelihood projects.
+        </p>
+    </div>
+</section>
+
+<!-- HOW WE WORK -->
+<section class="process">
+    <h2>How We Work</h2>
+    <ul>
+        <li>Community Identification</li>
+        <li>Needs Assessment</li>
+        <li>Program Implementation</li>
+        <li>Monitoring & Evaluation</li>
+    </ul>
+</section>
+
+<!-- CALL TO ACTION -->
+<section class="cta">
+    <h2>Support Our Programs</h2>
+    <button onclick="donate()">Donate Now</button>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="footer-container">
+
+        <div class="footer-section">
+            <h3>Gramvikas Seva</h3>
+            <p>
+                Working towards sustainable rural development through
+                education, healthcare, and empowerment initiatives.
+            </p>
+        </div>
+
+        <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About Us</a></li>
-                <li><a href="programmes.html" class="active">Programme</a></li>
+                <li><a href="programmes.html">Programme</a></li>
                 <li><a href="gallary.html">Gallery</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
-        </nav>
-    </header>
-
-    <!-- PAGE BANNER -->
-    <section class="page-banner">
-        <h1>Our Programs</h1>
-        <p>Creating sustainable impact in rural communities</p>
-    </section>
-
-    <!-- PROGRAMS SECTION -->
-    <section class="programs">
-        <div class="program-card">
-            <div class="img-text">
-                <img src="images/education.webp" alt="Education Program">
-                <h3>Education</h3>
-            </div>
-            <p>
-                Providing quality education, digital learning,
-                scholarships, and school infrastructure.
-            </p>
         </div>
 
-        <div class="program-card">
-            <div class="img-text">
-                <img src="images/healthcare.webp" alt="Education Program">
-                <h3>Healthcare</h3>
-            </div>
-            <p>
-                Health camps, maternal care, nutrition awareness,
-                and medical support in villages.
-            </p>
+        <div class="footer-section">
+            <h4>Contact Us</h4>
+            <p>Email: gramvikasseva@gmail.com</p>
+            <p>Phone: +91 98765 43210</p>
+            <p>Pune, Maharashtra</p>
         </div>
 
-        <div class="program-card">
-            <div class="img-text">
-                <img src="images/women.jfif" alt="Education Program">
-                <h3>women Empowerment</h3>
-            </div>
-            <p>
-                Skill development, self-help groups,
-                financial literacy for women.
-            </p>
-        </div>
+    </div>
 
-        <div class="program-card">
-            <div class="img-text">
-                <img src="images/rural.jfif" alt="Education Program">
-                <h3>Rural Development</h3>
-            </div>
-            <p>
-                Clean water, sanitation, housing
-                and livelihood projects.
-            </p>
-        </div>
-    </section>
+    <div class="footer-bottom">
+        <p>© 2026 Gramvikas Seva. All Rights Reserved.</p>
+    </div>
+</footer>
 
-    <!-- HOW WE WORK -->
-    <section class="process">
-        <h2>How We Work</h2>
-        <ul>
-            <li>Community Identification</li>
-            <li>Needs Assessment</li>
-            <li>Program Implementation</li>
-            <li>Monitoring & Evaluation</li>
-        </ul>
-    </section>
-
-    <!-- CALL TO ACTION -->
-    <section class="cta">
-        <h2>Support Our Programs</h2>
-        <button>Donate Now</button>
-    </section>
-
-    <!-- FOOTER -->
-    <footer class="site-footer">
-            <div class="footer-container">
-
-                <div class="footer-section">
-                    <h3>Gramvikas Seva</h3>
-                    <p>
-                        Working towards sustainable rural development through
-                        education, healthcare, and empowerment initiatives.
-                    </p>
-                </div>
-
-                <div class="footer-section">
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="about.html">About Us</a></li>
-                        <li><a href="programmes.html">Programme</a></li>
-                        <li><a href="gallary.html">Gallery</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-
-                <div class="footer-section">
-                    <h4>Contact Us</h4>
-                    <p>Email: gramvikasseva@gmail.com</p>
-                    <p>Phone: +91 98765 43210</p>
-                    <p>Pune, Maharashtra</p>
-                </div>
-
-            </div>
-
-        <div class="footer-bottom">
-            <p>© 2026 Gramvikas Seva. All Rights Reserved.</p>
-        </div>
-    </footer>
-
+<script>
+    function donate() {
+        window.location.href = "donate.html";
+    }
+</script>
 
 </body>
 </html>

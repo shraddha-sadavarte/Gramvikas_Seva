@@ -1,0 +1,128 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* PAGE BANNER */
+.page-banner {
+    background: linear-gradient(135deg, #2e7d32, #4caf50);
+    color: #fff;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.page-banner h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.page-banner p {
+    font-size: 1.1rem;
+    opacity: 0.95;
+}
+
+/* RECEIPT SECTION */
+section {
+    max-width: 600px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 30px 25px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+section h2 {
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+    color: #2e7d32;
+}
+
+section p {
+    font-size: 1rem;
+    margin-bottom: 12px;
+    color: #333;
+}
+
+section b {
+    color: #000;
+}
+
+/* BUTTON */
+button {
+    margin-top: 25px;
+    background-color: #2e7d32;
+    color: #ffffff;
+    border: none;
+    padding: 12px 26px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #1b5e20;
+    transform: translateY(-2px);
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+
+    .page-banner {
+        padding: 45px 15px;
+    }
+
+    .page-banner h1 {
+        font-size: 1.8rem;
+    }
+
+    .page-banner p {
+        font-size: 1rem;
+    }
+
+    section {
+        margin: 25px 15px;
+        padding: 25px 18px;
+    }
+
+    section h2 {
+        font-size: 1.4rem;
+    }
+
+    section p {
+        font-size: 0.95rem;
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+        font-size: 14px;
+    }
+}
+
+/* PRINT STYLE (RECEIPT DOWNLOAD) */
+@media print {
+    body {
+        background: #fff;
+    }
+
+    button {
+        display: none;
+    }
+
+    .page-banner {
+        background: none;
+        color: #000;
+        padding: 20px 0;
+    }
+
+    section {
+        box-shadow: none;
+        border: 1px solid #ccc;
+    }
+}

@@ -1,71 +1,83 @@
-/* programmes */
+/* BANNER */
 .page-banner {
-    background: #37993a;
+    background: linear-gradient(to right, #2e8b57, #4CAF50);
     color: white;
     text-align: center;
-    padding: 60px 20px;
+    padding: 70px 20px;
 }
 
+.page-banner h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+/* PROGRAM CARDS */
 .programs {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 0 20px;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 25px;
-    padding: 60px 20px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
 }
 
 .program-card {
-    background: #fff;
+    background: white;
     padding: 25px;
-    border-radius: 8px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
 }
 
-.img-text{
+.img-text {
     display: flex;
-    flex-direction: row;
-    gap: 15px;
-    text-align: center;
     align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
 }
 
-.img-text img{
-    width: 80px;
-    height: 80px;
+.img-text img {
+    width: 70px;
+    height: 70px;
     border-radius: 8px;
     object-fit: cover;
 }
 
+.program-card h3 {
+    color: #2e8b57;
+}
+
+/* PROCESS */
 .process {
-    background: #f4f4f4;
-    padding: 50px 20px;
+    background: #ffffff;
+    padding: 60px 20px;
     text-align: center;
 }
 
 .process ul {
     list-style: none;
+    margin-top: 20px;
 }
 
 .process li {
     margin: 10px 0;
+    font-weight: 500;
 }
 
+/* CTA */
 .cta {
-    background: #4CAF50;
+    background: #2e8b57;
     color: white;
     text-align: center;
-    padding: 50px 20px;
+    padding: 60px 20px;
 }
 
 .cta button {
-    padding: 12px 25px;
-    background: #ebb944;
-    color: white;
+    margin-top: 20px;
+    padding: 12px 30px;
     border: none;
+    border-radius: 25px;
+    background: white;
+    color: #2e8b57;
     font-size: 16px;
     cursor: pointer;
-    margin-top: 20px;
-}
-
-.cta button:hover {
-    background: #e4b035;
 }

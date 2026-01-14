@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Payment Successful</title>
+    <link rel="stylesheet" href="paySuccess.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+
+<section class="page-banner">
+    <h1>Payment Successful 🎉</h1>
+    <p>Thank you for supporting Gramvikas Seva</p>
+</section>
+
+<section style="text-align:center; padding:40px;">
+    <h2>Donation Receipt</h2>
+    <p><b>Name:</b> <span id="rName"></span></p>
+    <p><b>Email:</b> <span id="rEmail"></span></p>
+    <p><b>Amount:</b> ₹<span id="rAmount"></span></p>
+
+    <button onclick="downloadReceipt()">Download Receipt</button>
+</section>
+
+<script>
+document.getElementById("rName").innerText =
+    localStorage.getItem("donorName");
+document.getElementById("rEmail").innerText =
+    localStorage.getItem("donorEmail");
+document.getElementById("rAmount").innerText =
+    localStorage.getItem("donationAmount");
+
+function downloadReceipt() {
+    const { jsPDF } = window.jspdf;
+    const doc = new jsPDF();
+
+    doc.setFontSize(18);
+    doc.text("Gramvikas Seva", 20, 20);
+
+    doc.setFontSize(14);
+    doc.text("Donation Receipt", 20, 35);
+
+    doc.setFontSize(12);
+    doc.text(`Name: ${localStorage.getItem("donorName")}`, 20, 50);
+    doc.text(`Email: ${localStorage.getItem("donorEmail")}`, 20, 60);
+    doc.text(`Amount: ₹${localStorage.getItem("donationAmount")}`, 20, 70);
+    doc.text(`Date: ${new Date().toLocaleDateString()}`, 20, 80);
+
+    doc.text("Thank you for your generous contribution!", 20, 100);
+
+    doc.save("Gramvikas-Seva-Receipt.pdf");
+}
+</script>
+
+</body>
+</html>

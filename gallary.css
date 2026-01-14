@@ -54,3 +54,174 @@
 .cta button:hover {
     background: #e4b035;
 }
+
+/* PAGE BANNER */
+.page-banner {
+    background: linear-gradient(to right, #2e8b57, #4CAF50);
+    color: white;
+    text-align:center;
+}
+.admin-panel {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 25px;
+    background: #f4f4f4;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Admin Button */
+.admin-access {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.admin-access button {
+    padding: 10px 25px;
+    background: #2e8b57;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+/* Admin Modal */
+.admin-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    z-index: 1000;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* ADMIN MODAL BACKDROP */
+.admin-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999; /* VERY IMPORTANT */
+}
+
+/* MODAL CONTENT */
+.admin-modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 320px;
+    text-align: center;
+    position: relative;
+    z-index: 10000;
+}
+
+/* Admin login button and logout button */
+#adminBtn button,
+#logoutBtn button {
+    background-color: #2e7d32;        /* NGO green */
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+#adminBtn button:hover,
+#logoutBtn button:hover {
+    background-color: #1b5e20;
+    transform: translateY(-1px);
+}
+
+/* INPUTS */
+.admin-modal-content input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+/* LOGIN BUTTON */
+.admin-modal-content button {
+    width: 100%;
+    padding: 10px;
+    background: #2e8b57;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.admin-modal-content button:hover {
+    background: #256f46;
+}
+
+/* CLOSE BUTTON */
+.admin-modal .close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 22px;
+    cursor: pointer;
+}
+.gallery-item {
+    position: relative;
+}
+
+/* Hide delete button by default */
+.delete-btn {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: red;
+    color: white;
+    font-size: 18px;
+    padding: 2px 6px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: none;
+    z-index: 10;
+}
+
+/* Show delete ONLY when admin + hover */
+.admin-logged-in .gallery-item:hover .delete-btn {
+    display: block;
+}
+
+
+/* optional hover effect */
+.delete-btn:hover {
+    background: darkred;
+}
+
+/* Admin Upload */
+.admin-upload {
+    max-width: 500px;
+    margin: 40px auto;
+    text-align: center;
+    background: #f4f4f4;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.admin-upload button {
+    margin-top: 15px;
+    padding: 10px 25px;
+    background: #2e8b57;
+    color: white;
+    border: none;
+    border-radius: 20px;
+}

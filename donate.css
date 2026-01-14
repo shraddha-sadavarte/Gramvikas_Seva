@@ -1,0 +1,347 @@
+/* PAGE BANNER */
+.page-banner {
+    background: linear-gradient(to right, #2e8b57, #4CAF50);
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.page-banner h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.page-banner p {
+    font-size: 18px;
+}
+
+/* DONATE SECTION */
+.donate-container {
+    max-width: 1100px;
+    margin: 70px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 50px;
+}
+
+/* LEFT INFO */
+.donate-info h2 {
+    color: #2e8b57;
+    margin-bottom: 20px;
+}
+
+.donate-info p {
+    margin-bottom: 20px;
+    line-height: 1.7;
+}
+
+.donate-points {
+    list-style: none;
+}
+
+.donate-points li {
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+/* FORM */
+.donate-form {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.donate-form h2 {
+    color: #2e8b57;
+    margin-bottom: 25px;
+}
+
+.donate-form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+}
+
+.donate-form input,
+.donate-form select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.donate-form button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 30px;
+    background: #2e8b57;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.donate-form button:hover {
+    background: #1e6f43;
+}
+
+/* IMPACT */
+.impact {
+    background: #f9f9f9;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.section-title {
+    color: #2e8b57;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.impact-grid {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+}
+
+.impact-card {
+    background: #2e8b57;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.impact-card h3 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .page-banner h1 {
+        font-size: 30px;
+    }
+
+    .section-title {
+        font-size: 26px;
+    }
+}
+
+/* =========================
+   RESPONSIVE DONATE PAGE
+========================= */
+
+/* Donate section */
+.donate-container {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+    align-items: flex-start; 
+    gap: 40px; 
+    padding: 20px;
+}
+
+.donate-info {
+    flex: 1 1 300px; /* Growable, minimum 300px */
+    max-width: 500px;
+}
+
+/* Left info */
+.donate-info h2,
+.donate-form h2 {
+    color: #2e8b57;
+    margin-bottom: 15px;
+}
+
+.donate-info p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.donate-points li {
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+/* Style for the donation form */
+.donate-form {
+    flex: 1 1 300px;
+    max-width: 400px;
+    background-color: #f9f9f9; /* Optional: light background */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.donate-form input,
+.donate-form select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+.donate-form button {
+    width: 100%;
+    background: #2e8b57;
+    color: white;
+    border: none;
+    padding: 14px;
+    font-size: 16px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.donate-form button:hover {
+    background: #1e6f43;
+}
+
+/* =========================
+   QR PAYMENT MODAL
+========================= */
+.payment-modal {
+    position: fixed;          
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6); 
+    display: flex;
+    justify-content: center;  
+    align-items: center;      
+    z-index: 1000;            
+}
+
+.payment-box {
+    background: white;
+    padding: 25px;
+    width: 100%;
+    max-width: 380px;
+    border-radius: 16px;
+    text-align: center;
+    position: relative;
+}
+
+.payment-box h2 {
+    color: #2e8b57;
+    margin-bottom: 10px;
+}
+
+.payment-box img {
+    width: 220px;
+    max-width: 100%;
+    margin: 15px auto;
+}
+
+.upi-text {
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+.thank-you {
+    font-size: 14px;
+    color: #555;
+    margin-top: 10px;
+}
+
+.close {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* =========================
+   IMPACT SECTION
+========================= */
+
+.impact {
+    padding: 60px 20px;
+    background: #f4f7f6;
+}
+
+.impact-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.impact-card {
+    background: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+
+.impact-card h3 {
+    color: #2e8b57;
+    font-size: 28px;
+}
+
+/* =========================
+   TABLET (≤ 900px)
+========================= */
+
+@media (max-width: 900px) {
+    .donate-container {
+        grid-template-columns: 1fr;
+    }
+
+    .impact-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* =========================
+   MOBILE (≤ 480px)
+========================= */
+
+@media (max-width: 480px) {
+
+    .page-banner h1 {
+        font-size: 26px;
+    }
+
+    .donate-form {
+        padding: 20px;
+    }
+
+    .donate-form button {
+        font-size: 15px;
+        padding: 12px;
+    }
+
+    .payment-box img {
+        width: 200px;
+    }
+
+    .impact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.payment-box button{
+    margin-top: 25px;
+    background-color: #2e7d32;
+    color: #ffffff;
+    border: none;
+    padding: 12px 26px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+

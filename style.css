@@ -2,75 +2,101 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
 }
 
-html, body {
-    height: 100%;
+body {
+    background-color: #f7f9f8;
+    color: #333;
 }
 
-header {
-    background-color: #4CAF50;
-    text-align: center;      /* CENTER EVERYTHING */
-    padding: 20px 0;
+/* HEADER */
+.main-header {
+    background: #ffffff;
+    border-bottom: 4px solid #2e8b57;
+    padding: 15px 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* logo left, nav right */
+}
+
+/* LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
 }
 
 .logo img {
-    height: 70px;
-    margin-bottom: 15px;     /* SPACE BELOW LOGO */
+    height: 60px;
 }
 
+.logo h1 {
+    color: #2e8b57;
+    font-size: 22px;
+    white-space: nowrap;
+}
+
+/* NAV */
 nav {
     display: flex;
-    justify-content: center;
+    align-items: center;
 }
 
 .nav-links {
+    list-style: none;
     display: flex;
     align-items: center;
     gap: 25px;
-    list-style: none;
-    font-size: 20px;
 }
 
+/* Normal nav links */
 .nav-links a {
-    color: white;
     text-decoration: none;
-    font-weight: bold;
+    font-weight: 600;
+    color: #111010;
+    padding: 8px 12px;
+    display: inline-block;
 }
 
-.donate-btn {
-    padding: 8px 16px;
-    background-color: white;
-    color: #4CAF50;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
-    font-size: 20px;
+/* Active & hover for normal links ONLY */
+.nav-links li a:not(.donate-btn):hover,
+.nav-links li a:not(.donate-btn).active {
+    color: #2e8b57;
 }
 
-.donate-btn:hover {
-    background-color: #f1f1f1;
+/* DONATE BUTTON */
+.nav-links li a.donate-btn {
+    background: #2e7d32;
+    color: #ffffff;
+    padding: 10px 24px;
+    border-radius: 30px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: normal;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
 }
 
-.active{
-    text-decoration: underline;
-    font-weight: bold;
+/* Hover */
+.nav-links li a.donate-btn:hover {
+    background: #1b5e20;
+    color: #ffffff;
 }
 
-/* Slideshow container */
+
+/* SLIDESHOW */
 .slideshow-container {
-    width: 100%;
-    height: calc(100vh - 140px); /* header height */
+    height: calc(100vh - 160px);
     position: relative;
     overflow: hidden;
 }
 
-
-/* Slides */
 .slide {
-    width: 100%;
-    height: 100%;
     display: none;
+    height: 100%;
 }
 
 .slide img {
@@ -79,76 +105,167 @@ nav {
     object-fit: cover;
 }
 
-
-.slide-text{
+/* HERO TEXT */
+.slide-text {
     position: absolute;
-    bottom: 20px;
+    top: 50%;
     left: 50%;
-    transform: translateX(-50%);
-    color: #f2f2f2;
-    font-size: 24px;
-    background-color: rgba(0, 0, 0, 0.5);
-    padding: 10px 20px;
-    border-radius: 5px;
+    transform: translate(-50%, -50%);
     text-align: center;
+    color: white;
+    background: rgba(0,0,0,0.45);
+    padding: 30px;
+    border-radius: 10px;
 }
 
-/* Fade animation */
-.fade {
-    animation: fadeEffect 1.5s;
+.slide-text h2 {
+    font-size: 36px;
 }
 
-@keyframes fadeEffect {
-    from {opacity: 0.4}
-    to {opacity: 1}
+.slide-text p {
+    margin: 10px 0 20px;
+    font-size: 18px;
 }
 
-/* Dots */
+.hero-btn {
+    background: #2e8b57;
+    border: none;
+    padding: 10px 22px;
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+/* DOTS */
 .dots {
+    position: absolute;
+    bottom: 15px;
+    width: 100%;
     text-align: center;
-    padding: 15px;
-    background: #f4f4f4;
 }
 
 .dot {
     height: 12px;
     width: 12px;
-    margin: 0 5px;
-    background-color: #bbb;
-    border-radius: 50%;
+    background: #ccc;
     display: inline-block;
+    border-radius: 50%;
+    margin: 0 4px;
+}
+/* LOGIN OVERLAY */
+.login-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+/* LOGIN MODAL */
+.login-modal {
+    background: rgba(255, 255, 255, 0.95);
+    width: 350px;
+    padding: 35px;
+    border-radius: 15px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+/* CLOSE BUTTON */
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 18px;
+    font-size: 26px;
+    cursor: pointer;
+    color: #555;
+}
+
+/* TEXT */
+.login-modal h2 {
+    color: #2e8b57;
+    margin-bottom: 10px;
+}
+
+.login-subtext {
+    font-size: 14px;
+    margin-bottom: 25px;
+    color: #555;
+}
+
+/* FORM */
+.login-form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.login-form button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background: #2e8b57;
+    color: white;
+    font-size: 16px;
     cursor: pointer;
 }
 
-.dot.active {
-    background-color: #4CAF50;
+.login-form button:hover {
+    background: #1e6f43;
 }
 
-/* footer */
+/* CONTINUE LINK */
+.continue-text {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.continue-text a {
+    color: #2e8b57;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.continue-text a:hover {
+    text-decoration: underline;
+}
+
+/* RESPONSIVE */
+@media (max-width: 480px) {
+    .login-modal {
+        width: 90%;
+    }
+}
+
+/* FOOTER */
 .site-footer {
-    background-color: #2f2f2f;
-    color: #ddd;
+    background: #1f1f1f;
+    color: #ccc;
     padding-top: 40px;
 }
 
 .footer-container {
     max-width: 1100px;
     margin: auto;
-    padding: 0 20px 30px;
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 30px;
+    padding: 0 20px 30px;
 }
 
 .footer-section h3,
 .footer-section h4 {
-    color: #4CAF50;
+    color: #2e8b57;
     margin-bottom: 15px;
-}
-
-.footer-section p {
-    font-size: 14px;
-    line-height: 1.6;
 }
 
 .footer-section ul {
@@ -160,23 +277,17 @@ nav {
 }
 
 .footer-section ul li a {
-    color: #ddd;
+    color: #ccc;
     text-decoration: none;
-    font-size: 14px;
 }
 
 .footer-section ul li a:hover {
-    color: #4CAF50;
+    color: #2e8b57;
 }
 
 .footer-bottom {
-    background-color: #222;
+    background: #111;
     text-align: center;
-    padding: 15px 0;
-}
-
-.footer-bottom p {
-    margin: 0;
+    padding: 15px;
     font-size: 14px;
 }
-
